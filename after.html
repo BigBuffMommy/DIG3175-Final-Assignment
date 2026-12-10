@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Product Information – Robot Craftsman Hood for Toyota GT86 / Scion FR-S / Subaru BRZ (accessible version)</title>
+<style>
+  /* ---------- Design tokens (all text/UI colours checked against WCAG 2.2 AA) ---------- */
+  :root {
+    color-scheme: light dark;
+    --bg:        #ffffff;
+    --text:      #1b1f24;   /* 16.56:1 on --bg */
+    --muted:     #4a5360;   /* 7.79:1 on --bg, 7.19:1 on --stripe – secondary notes */
+    --th-bg:     #e6edf5;   /* header cells */
+    --th-text:   #0f1720;   /* 15.29:1 on --th-bg */
+    --stripe:    #f4f6f9;
+    --border:    #5b6572;   /* 5.92:1 on --bg – row/column lines stay visible (needs 3:1) */
+    --link:      #0a4fa3;   /* 7.89:1 on --bg, 7.29:1 on --stripe */
+    --link-hover:#062f63;
+    --focus:     #0b3d91;
+    --focus-bg:  #fff3b0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg:        #12161b;
+      --text:      #e8ecf1;
+      --muted:     #b4bfcc;
+      --th-bg:     #1f2a37;
+      --th-text:   #f4f7fb;
+      --stripe:    #181e26;
+      --border:    #8b96a5;
+      --link:      #8ab4ff;
+      --link-hover:#c3d8ff;
+      --focus:     #ffd54a;
+      --focus-bg:  #3a3300;
+    }
+  }
+
+  /* ---------- Page ---------- */
+  * { box-sizing: border-box; }
+  html { font-size: 100%; }                 /* respects the user's browser text size (1.4.4) */
+  body {
+    margin: 0;
+    padding: 1rem;
+    background: var(--bg);
+    color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    font-size: 1rem;                        /* 16px minimum body size */
+    line-height: 1.6;
+  }
+  main { max-width: 64rem; margin: 0 auto; }
+  h1 { font-size: 1.5rem; line-height: 1.3; margin: 0 0 .5rem; }
+  .lede { color: var(--muted); margin: 0 0 1.5rem; max-width: 70ch; }
+
+  /* ---------- Product information table ---------- */
+  .spec {
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid var(--border);
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+  .spec caption {
+    caption-side: top;
+    text-align: left;
+    font-size: 1.25rem;
+    font-weight: 700;
+    padding: 0 0 .75rem;
+  }
+  .spec th, .spec td {
+    padding: .75rem 1rem;
+    border: 1px solid var(--border);
+    text-align: left;
+    vertical-align: top;
+    overflow-wrap: anywhere;                /* long words never force sideways scrolling */
+  }
+  .spec thead th { background: var(--th-bg); color: var(--th-text); font-weight: 700; }
+  .spec tbody th {
+    width: clamp(9rem, 28%, 15rem);
+    background: var(--th-bg);
+    color: var(--th-text);
+    font-weight: 700;
+  }
+  .spec tbody tr:nth-child(even) td { background: var(--stripe); }
+
+  /* Readable line length inside long cells */
+  .spec td > * { max-width: 70ch; }
+  .spec p, .spec ul, .spec dl { margin: 0; }
+  .spec p + p, .spec p + ul, .spec ul + p, .spec dl + p { margin-top: .75rem; }
+  .spec ul { padding-left: 1.25rem; }
+  .spec li + li { margin-top: .25rem; }
+  .spec dt { font-weight: 700; margin-top: 1rem; }
+  .spec dt:first-child { margin-top: 0; }
+  .spec dd { margin: .25rem 0 0; }
+  .spec dd ul { margin-top: .25rem; }
+  .note { color: var(--muted); }
+
+  /* ---------- Links & focus ---------- */
+  a { color: var(--link); text-decoration: underline; text-underline-offset: .15em; text-decoration-thickness: .08em; }
+  a:hover { color: var(--link-hover); text-decoration-thickness: .15em; }
+  .spec td a { display: inline-block; min-height: 1.5rem; }   /* ≥24×24 CSS px target (2.5.8) */
+  :focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 3px;
+    background: var(--focus-bg);
+    color: var(--text);
+    border-radius: 2px;
+  }
+
+  /* ---------- Reflow: stack rows on narrow screens (1.4.10) ---------- */
+  .visually-hidden {
+    position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+  }
+  @media (max-width: 40rem) {
+    .spec, .spec caption, .spec tbody, .spec tr, .spec th, .spec td { display: block; width: 100%; }
+    .spec { border: 0; }
+    .spec thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+    .spec tbody th { width: 100%; border-bottom: 0; }
+    .spec tr { margin-bottom: 1rem; }
+    .spec td { border-top: 0; }
+  }
+
+  /* ---------- Windows High Contrast / forced colours ---------- */
+  @media (forced-colors: active) {
+    .spec th, .spec td { border: 1px solid CanvasText; }
+    :focus-visible { outline: 3px solid Highlight; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <h1>Robot Craftsman Hood for Toyota GT86 Scion FR-S BRZ Carbon Fiber or FRP</h1>
+  <p class="lede">Accessible rebuild of the product information table. Content is unchanged; structure, text size, contrast, focus and reflow are improved.</p>
+
+  <!--
+    NOTE ON ROLES: the role attributes below are deliberate. On screens under 40rem the
+    table is restyled to display:block so rows stack. Some browsers/screen readers drop table
+    semantics when display changes; the explicit roles keep header↔cell relationships intact.
+  -->
+  <table class="spec" role="table">
+    <caption>Product information: Robot Craftsman hood for Toyota GT86, Scion FR-S and Subaru BRZ</caption>
+    <thead role="rowgroup">
+      <tr role="row">
+        <th scope="col" role="columnheader">Specification</th>
+        <th scope="col" role="columnheader">Details</th>
+      </tr>
+    </thead>
+    <tbody role="rowgroup">
+      <tr role="row">
+        <th scope="row" role="rowheader">Vehicle Make</th>
+        <td role="cell">Toyota</td>
+      </tr>
+      <tr role="row">
+        <th scope="row" role="rowheader">Vehicle Model &amp; Chassis &amp; Year</th>
+        <td role="cell">
+          <ul>
+            <li>GT86 86 TRD GT SE Base ZN6 2017-2020</li>
+            <li>Scion FR-S FRS ZN6 2013-2016</li>
+            <li>BRZ TS Limited Premium ZC6 2013-2020</li>
+          </ul>
+          <p class="note">Compatible with ROBOT widebody kit.</p>
+        </td>
+      </tr>
+      <tr role="row">
+        <th scope="row" role="rowheader">Vehicle Body Type</th>
+        <td role="cell">2 Door Coupe</td>
+      </tr>
+      <tr role="row">
+        <th scope="row" role="rowheader">Brand</th>
+        <td role="cell"><a href="https://robotcraftsman.com">Robot Craftsman</a></td>
+      </tr>
+      <tr role="row">
+        <th scope="row" role="rowheader">Product Category</th>
+        <td role="cell">Hood</td>
+      </tr>
+      <tr role="row">
+        <th scope="row" role="rowheader">Installation Method</th>
+        <td role="cell">Replacement with OEM mounting points.</td>
+      </tr>
+      <tr role="row">
+        <th scope="row" role="rowheader">Professional Installation Recommendation</th>
+        <td role="cell">Professional installation recommended.</td>
+      </tr>
+      <tr role="row">
+        <th scope="row" role="rowheader">Installation Guide</th>
+        <td role="cell">Call in for instructions.</td>
+      </tr>
+      <tr role="row">
+        <th scope="row" role="rowheader">Package Content</th>
+        <td role="cell">Hood Bonnet x1 Set (2 pcs)</td>
+      </tr>
+      <tr role="row">
+        <th scope="row" role="rowheader">Material Options</th>
+        <td role="cell">
+          <dl>
+            <dt>FRP or Carbon</dt>
+            <dd>FRP or Carbon/Paintable – this product is meant to be painted by the end-user. The product may be made of FRP, partial carbon fiber, or carbon fiber. Customer does not get a choice between FRP or Carbon.</dd>
+            <dt>Single-sided Vacuumed Carbon</dt>
+            <dd>
+              <ul>
+                <li>Top side: Carbon Fiber with UV Protection Clearcoat</li>
+                <li>Underside: FRP with Matte Black Primed Unpainted Finish</li>
+              </ul>
+            </dd>
+            <dt>Double-sided Vacuumed Carbon</dt>
+            <dd>
+              <ul>
+                <li>Top side: Carbon Fiber with UV Protection Clearcoat</li>
+                <li>Underside: Carbon Fiber with Matte Finish</li>
+              </ul>
+            </dd>
+          </dl>
+        </td>
+      </tr>
+      <tr role="row">
+        <th scope="row" role="rowheader">Carbon Pattern Options</th>
+        <td role="cell">
+          <dl>
+            <dt>Woven 3k (default option)</dt>
+            <dd>Woven Carbon Fiber (Standard 2x2 or 3k) – the most common carbon fiber weave. 2x2 weave woven carbon fiber is the default if listing does not specify the pattern. Woven 3K carbon fiber is a lightweight and high-strength material made from bundles of 3,000 carbon filaments (referred to as "3K") that are woven into a fabric pattern, typically in a twill or plain weave. It offers excellent tensile strength, stiffness, and durability while maintaining a sleek, smooth appearance with a distinctive checkerboard pattern.</dd>
+            <dt>Forged (20% extra charge, made to order)</dt>
+            <dd>Forged carbon fiber – a composite material made from randomly arranged, short carbon fiber strands combined with resin and compressed in a mold. Forged carbon fiber offers greater design flexibility compared to 3K woven carbon fiber, as it can be molded into more complex shapes without compromising structural integrity. Its random fiber orientation reduces weak points caused by the directional patterns in 3K weaves, enhancing impact resistance. Additionally, it has a unique aesthetic appeal, with a marbled texture that stands out from the uniform weave of 3K carbon fiber.</dd>
+            <dt>Honeycomb (20% extra charge, made to order)</dt>
+            <dd>Honeycomb carbon fiber – combines woven 3K carbon fiber layers with a lightweight honeycomb weave, creating a sandwich structure that offers exceptional stiffness-to-weight ratio. This configuration provides excellent rigidity, impact resistance, and thermal insulation, making it ideal for aerospace, automotive, and high-performance sporting applications. The honeycomb weave significantly reduces material weight while maintaining strength, making it a preferred choice for lightweight structural components.</dd>
+          </dl>
+          <p class="note">To place order for other bespoke or creative options, please email or call in.</p>
+        </td>
+      </tr>
+      <tr role="row">
+        <th scope="row" role="rowheader">Finish Options</th>
+        <td role="cell">
+          <ul>
+            <li>Gloss Finish (default option)</li>
+            <li>Matte Finish (10% extra charge, made to order)</li>
+            <li>FRP or Carbon / Paintable</li>
+          </ul>
+        </td>
+      </tr>
+      <tr role="row">
+        <th scope="row" role="rowheader">Estimate Installation Hours</th>
+        <td role="cell">2 Hours</td>
+      </tr>
+      <tr role="row">
+        <th scope="row" role="rowheader">Additional Information</th>
+        <td role="cell">Designed to be installed with Robot Craftsman front bumper</td>
+      </tr>
+    </tbody>
+  </table>
+</main>
+</body>
+</html>
